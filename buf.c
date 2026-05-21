@@ -975,7 +975,7 @@ xmlBufferResize(xmlBuffer *buf, unsigned int size)
     if (buf == NULL)
         return(0);
     if (size < buf->size)
-        return(1);
+        return(0);
     res = xmlBufferGrow(buf, size - buf->use);
 
     return(res < 0 ? 0 : 1);
